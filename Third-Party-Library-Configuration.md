@@ -14,9 +14,12 @@ This option enables METIS graph partitioner support.
 **ENABLE\_SCOTCH [ON/OFF]**  
 This option enables Scotch graph partitioner support.
 
+**CMAKE\_INSTALL\_PREFIX [path-to-install-directory]**
+This option must be set to a directory that is writeable by the user.  The default is ***/usr/local***.
+
 # Invoking CMake
 In general, users should enable all third-party library options.  To do so, from the top-level third-party directory, execute:
 
     % mkdir build
     % cd build
-    % cmake -DENABLE_EXODUS=ON -DENABLE_LAPACK=ON -DENABLE_METIS=ON -DENABLE_SCOTCH=ON ..
+    % cmake -DCMAKE_INSTALL_PREFIX=/home/user/install-dir -DENABLE_EXODUS=ON -DENABLE_LAPACK=ON -DENABLE_METIS=ON -DENABLE_SCOTCH=ON ..
