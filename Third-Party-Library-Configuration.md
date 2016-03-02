@@ -1,6 +1,6 @@
 FleCSI makes use of several third-party libraries.  This section documents the CMake options that are available when configuring the third-party.git project.
 
-# Third-Party
+# CMake Configuration Options
 
 **ENABLE\_EXODUS [ON/OFF]**  
 This option should be enabled to provide support for the Exodus II file format (Cubit).  Selecting this option will enable other options that configure how Exodus is used (NetCDF, SZip, ZLib, and HDF5).
