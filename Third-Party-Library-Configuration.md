@@ -1,4 +1,4 @@
-FleCSI makes use of several third-party libraries.  This section documents the CMake options that are available when configuring both the third-party.git project, and FleCSI.
+FleCSI makes use of several third-party libraries.  This section documents the CMake options that are available when configuring the third-party.git project.
 
 # Third-Party
 
@@ -14,4 +14,8 @@ This option enables METIS graph partitioner support.
 **ENABLE\_SCOTCH [ON/OFF]**  
 This option enables Scotch graph partitioner support.
 
-# FleCSI
+# Invoking CMake
+
+    % mkdir build
+    % cd build
+    % cmake -DENABLE_EXODUS=ON -DENABLE_LAPACK=ON -DENABLE_METIS=ON -DENABLE_SCOTCH=ON ..
