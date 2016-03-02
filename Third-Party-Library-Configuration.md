@@ -14,7 +14,7 @@ This option enables METIS graph partitioner support.
 **ENABLE\_SCOTCH [ON/OFF]**  
 This option enables Scotch graph partitioner support.
 
-**CMAKE\_INSTALL\_PREFIX [path-to-install-directory]**
+**CMAKE\_INSTALL\_PREFIX [path-to-install-directory]**  
 This option must be set to a directory that is writeable by the user.  The default is ***/usr/local***.
 
 # Invoking CMake
