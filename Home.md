@@ -1,1 +1,1 @@
-[Third-Party Library Configuration](third-party)
+[Third-Party Library Configuration](wiki/Third-Party-Library-Configuration)
