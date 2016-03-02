@@ -1,1 +1,1 @@
-# Developer Notes
+[Third-Party Library Configuration](third-party)
