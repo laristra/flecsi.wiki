@@ -22,4 +22,4 @@ In general, users should enable all third-party library options.  To do so, from
 
     % mkdir build
     % cd build
-    % cmake -DCMAKE_INSTALL_PREFIX=/home/user/install-dir -DENABLE_EXODUS=ON -DENABLE_LAPACK=ON -DENABLE_METIS=ON -DENABLE_SCOTCH=ON ..
+    % cmake -DCMAKE_INSTALL_PREFIX=... -DENABLE_EXODUS=ON -DENABLE_LAPACK=ON -DENABLE_METIS=ON -DENABLE_SCOTCH=ON ..
