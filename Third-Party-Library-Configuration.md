@@ -2,4 +2,6 @@ FleCSI makes use of several third-party libraries.  This section documents the C
 
 # Third-Party
 
+## ENABLE\_EXODUS
+
 # FleCSI
