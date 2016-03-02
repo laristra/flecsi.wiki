@@ -2,7 +2,7 @@ FleCSI makes use of several third-party libraries.  This section documents the C
 
 # Third-Party
 
-## ENABLE\_EXODUS ON/OFF
+**ENABLE\_EXODUS ON/OFF**
 This option should be enabled to provide support for the Exodus II file format (Cubit).  Selecting this option will enable other options that configure how Exodus is used (NetCDF, SZip, ZLib, and HDF5).
 
 ## ENABLE\_LAPACK ON/OFF
