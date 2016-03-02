@@ -15,6 +15,7 @@ This option enables METIS graph partitioner support.
 This option enables Scotch graph partitioner support.
 
 # Invoking CMake
+From the top-level third-party directory:
 
     % mkdir build
     % cd build
