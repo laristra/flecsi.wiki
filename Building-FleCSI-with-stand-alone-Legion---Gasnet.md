@@ -1,3 +1,6 @@
+This assumes you have an MPI configured for your system as GASNet and FleCSI will require it for this configuration. Try open-mpi http://www.open-mpi.org 
+
+
 Get GASNet (currently using version 1.26.4) 
 
 https://gasnet.lbl.gov
@@ -42,4 +45,24 @@ You should now have liblegion.so and librealm.so in your install dir
     -rwxr-xr-x. 1 name name 21919984 Sep 20 11:19 librealm.so.1
 
     -rwxr-xr-x. 1 name name 67707976 Sep 20 11:20 liblegion.so.1
+
+
+
+Clone FleCSI 
+
+    git clone https://github.com/gshipman/flecsi.git
+
+
+Make a build dir in the top level FleCSI src dir 
+
+    mkdir build && cd build 
+
+Cmake FleCSI (or ccmake if you prefer) 
+
+NOTE: THIS NEEDS TO BE FIXED TO PROPERLY BUILD THE LEGION MAPPERS IN FLECSI, NOT THIRD PARTY!!, THIS CURRENTLY DOESN'T WORK OTHERWISE 
+
+    cmake .. -DCMAKE_PREFIX_PATH=<path to legion install dir> -DENABLE_MPI=ON -DMPI_LIBRARY=<path to mpi lib>/libmpi.so -DENABLE_UNIT_TESTS=ON -DFLECSI_RUNTIME_MODEL=mpilegion -DLEGION_MAPPERS_LIBRARY=<path to mappers lib>/liblegion_mappers.so 
+
+
+    make -j 4 VERBOSE=1 2>&1 | tee make.out 
 
