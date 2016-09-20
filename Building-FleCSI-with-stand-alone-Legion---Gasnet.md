@@ -59,9 +59,7 @@ Make a build dir in the top level FleCSI src dir
 
 Cmake FleCSI (or ccmake if you prefer) 
 
-NOTE: THIS NEEDS TO BE FIXED TO PROPERLY BUILD THE LEGION MAPPERS IN FLECSI, NOT THIRD PARTY!!, THIS CURRENTLY DOESN'T WORK OTHERWISE 
-
-    cmake .. -DCMAKE_PREFIX_PATH=<path to legion install dir> -DENABLE_MPI=ON -DMPI_LIBRARY=<path to mpi lib>/libmpi.so -DENABLE_UNIT_TESTS=ON -DFLECSI_RUNTIME_MODEL=mpilegion -DLEGION_MAPPERS_LIBRARY=<path to mappers lib>/liblegion_mappers.so 
+    cmake .. -DCMAKE_PREFIX_PATH=<path to legion install dir> -DENABLE_MPI=ON -DMPI_LIBRARY=<path to mpi lib>/libmpi.so -DENABLE_UNIT_TESTS=ON -DFLECSI_RUNTIME_MODEL=mpilegion  
 
 
     make -j 4 VERBOSE=1 2>&1 | tee make.out 
