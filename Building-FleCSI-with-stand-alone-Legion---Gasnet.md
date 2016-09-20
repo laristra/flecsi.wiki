@@ -36,7 +36,7 @@ Make a build directory, say <top level legion src dir>/build
 
 Run cmake (or ccmake if you prefer), the following params are useful, make sure the conduit and the gasnet path match what you configured in GASNet 
 
-    cmake .. -DBUILD_SHARED_LIBS=ON -DCMAKE_INSTALL_PREFIX=<your desired install directory>  -DCMAKE_PREFIX_PATH=<gasnet install dir> -DGASNet_CONDUIT=<conduit> 
+    cmake .. -DBUILD_SHARED_LIBS=ON -DCMAKE_INSTALL_PREFIX=<your desired install directory>  -DCMAKE_PREFIX_PATH=<gasnet install dir> -DGASNet_CONDUIT=<conduit> -DLegion_DIR=<path_to_legion_build>/lib/cmake/Legion
 
 Now run make 
 
