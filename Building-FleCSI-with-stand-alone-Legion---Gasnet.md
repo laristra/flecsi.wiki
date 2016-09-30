@@ -67,3 +67,14 @@ Cmake FleCSI (or ccmake if you prefer)
 
 
     make -j 4 VERBOSE=1 2>&1 | tee make.out 
+
+If you receive a failure in compilation indicating that AM<conduit> symbols are missing, ensure that libam<conduit>.a was installed in your gasnet install path. We've seen an issue where this library is not picked up and then the Legion CMAKE build happily builds and links without it. If this is the case, you will need to rerun cmake and then rebuild Legion and install. Then rerun make here and the symbols should be picked up properly in the new librealm.so. 
+
+
+You can now test your installation of FleCSI with Legion. If using openmpi go to test/execution (from your Legion build dir). Run: mpirun -N 2 ./task 
+This should pass and you should see this only once as output: 
+mpilegion_runtime_driver started
+And you should also see this output: 
+Attempting to connect 2 processors with 1 points per processor
+
+If the driver task reports twice than you are running two distinct Legion runtimes as GASNet was not properly configured and built into the librealm.so library and hence the Legion processes cannot communicate with one another.  
