@@ -26,10 +26,6 @@ Checkout master:
 
     git checkout master 
 
-   Checkout to the "working" commit:
-  
-   git checkout 8520b955cdf5ef4f152b124eb925eda90ec3df42 (sep 19 2016)
-
 Make a build directory, say <top level legion src dir>/build 
 
     mkdir build && cd build 
