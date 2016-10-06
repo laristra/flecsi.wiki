@@ -12,7 +12,7 @@ Configure GASNet
 * make sure to select an MPI interop compatible conduit such as mpi or ibv conduit.  
 * make sure to compile with fPIC (position independent code) as we will be linking the static libs generated from gasnet into a legion shared library  
 
-    ./configure --disable-udp --prefix=<install path> --enable-mpi-compat --enable-mpi --enable-par CC=gcc -g -fPIC CXX=g++ -g -fPIC MPI_CC=mpicc -g -fPIC
+    ./configure --disable-udp --prefix=<install path> --enable-mpi-compat --enable-mpi --enable-par CC="gcc -g -fPIC" CXX="g++ -g -fPIC" MPI_CC="mpicc -g -fPIC"
 
 Build and install GASNet: 
 
