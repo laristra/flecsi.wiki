@@ -47,10 +47,21 @@ You should now have liblegion.so and librealm.so in your install dir
     -rwxr-xr-x. 1 name name 67707976 Sep 20 11:20 liblegion.so.1
 
 
+Clone Third Party (to get "cereal") 
+   git clone --recursive https://github.com/losalamos/flecsi-third-party.git
+   
+Make a build dir in the top level Third Party 
+   
+   mkdir build && cd build 
+
+ccmake Third Party, Enable CEREAL, build 
+  
+   ccmake .. 
 
 Clone FleCSI 
 
     git clone --recursive https://github.com/gshipman/flecsi.git
+
 
 
 Make a build dir in the top level FleCSI src dir 
