@@ -20,7 +20,7 @@ Build and install GASNet:
 
 Clone Legion: 
 
-    git clone --recursive https://github.com/StanfordLegion/legion.git
+    git clone https://github.com/StanfordLegion/legion.git
 
 Checkout master: 
 
@@ -50,7 +50,7 @@ You should now have liblegion.so and librealm.so in your install dir
 
 Clone FleCSI 
 
-    git clone https://github.com/gshipman/flecsi.git
+    git clone --recursive https://github.com/gshipman/flecsi.git
 
 
 Make a build dir in the top level FleCSI src dir 
