@@ -20,7 +20,7 @@ Build and install GASNet:
 
 Clone Legion: 
 
-    git clone https://github.com/StanfordLegion/legion.git
+    git clone --recursive https://github.com/StanfordLegion/legion.git
 
 Checkout master: 
 
