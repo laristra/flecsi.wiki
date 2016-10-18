@@ -96,25 +96,21 @@ In your .rc (say ~/.bashrc file) export the following
 When you run a FleCSI+Legion application you should see output such as below (note the ENV parameter output). If this is not present you may have an issue with your Legion+GASNet build 
 
 
-gshipman@vm1:~/local/src/flecsi-execution/build/test/execution$ mpirun -np 2 ./sprint 
-[==========] Running 1 test from 1 test case.
-[----------] Global test environment set-up.
-[----------] 1 test from task
-[ RUN      ] task.execute
-[==========] Running 1 test from 1 test case.
-[----------] Global test environment set-up.
-[----------] 1 test from task
-[ RUN      ] task.execute
-ENV parameter: GASNET_FREEZE = NO                               (default)
-ENV parameter: GASNET_NETWORKDEPTH = 4                          (default)
-ENV parameter: GASNET_DISABLE_ARGDECODE = NO                    (default)
-ENV parameter: GASNET_BACKTRACE = NO                            (default)
-ENV parameter: GASNET_TMPDIR = *not set*                        (default)
-ENV parameter: TMPDIR = *not set*                               (default)
-ENV parameter: GASNET_BACKTRACE_TYPE = GSTACK,PSTACK,GDB,EXECINFO   (default)
-ENV parameter: GASNET_FREEZE_ON_ERROR = NO                      (default)
-ENV parameter: GASNET_FREEZE_SIGNAL = *not set*                 (default)
-ENV parameter: GASNET_BACKTRACE_SIGNAL = *not set*              (default)
-ENV parameter: GASNET_NODEMAP_EXACT = NO                        (default)
-ENV parameter: GASNET_SUPERNODE_MAXSIZE = 0                     (default)
-ENV parameter: GASNET_PSHM_NETWORK_DEPTH = 32                   (default)
+    gshipman@vm1:~/local/src/flecsi-execution/build/test/execution$ mpirun -np 2 ./sprint 
+    [==========] Running 1 test from 1 test case.
+    [----------] Global test environment set-up.
+    [----------] 1 test from task
+    [ RUN      ] task.execute
+    [==========] Running 1 test from 1 test case.
+    [----------] Global test environment set-up.
+    [----------] 1 test from task
+    [ RUN      ] task.execute
+    ENV parameter: GASNET_FREEZE = NO                               (default)
+    ENV parameter: GASNET_NETWORKDEPTH = 4                          (default)
+    ENV parameter: GASNET_DISABLE_ARGDECODE = NO                    (default)
+    ENV parameter: GASNET_BACKTRACE = NO                            (default)
+    ENV parameter: GASNET_TMPDIR = *not set*                        (default)
+    ENV parameter: TMPDIR = *not set*                               (default)
+    ENV parameter: GASNET_BACKTRACE_TYPE = GSTACK,PSTACK,GDB,EXECINFO   (default)
+    ENV parameter: GASNET_FREEZE_ON_ERROR = NO                      (default)
+    ENV parameter: GASNET_FREEZE_SIGNAL = *not set*                 (default)
