@@ -1,5 +1,11 @@
-This assumes you have an MPI configured for your system as GASNet and FleCSI will require it for this configuration. Try open-mpi http://www.open-mpi.org 
+Get MPICH (currently using version 3.2 stable) 
+http://www.mpich.org
 
+    wget http://www.mpich.org/static/downloads/3.2/mpich-3.2.tar.gz
+    
+Enable thread multiple (GASNet will call MPI multi-threaded) 
+
+    ./configure --prefix=/home/gshipman/local --enable-threads=multiple
 
 Get GASNet (currently using version 1.26.4) 
 
@@ -70,8 +76,7 @@ Make a build dir in the top level FleCSI src dir
 
 Cmake FleCSI (or ccmake if you prefer) 
 
-    cmake .. -DCMAKE_PREFIX_PATH=<path to legion install dir> -DENABLE_MPI=ON -DMPI_LIBRARY=<path to mpi lib>/libmpi.so -DENABLE_UNIT_TESTS=ON -DFLECSI_RUNTIME_MODEL=mpilegion  
-
+    cmake ..  -DENABLE_MPI=ON -DMPI_LIBRARY=<path to mpi install dir> -DENABLE_UNIT_TESTS=ON -DFLECSI_RUNTIME_MODEL=mpilegion -DCereal_INCLUDE_DIR=<path to cereal> -DLegion_ROOT=<path to legion install dir> 
 
     make -j 4 VERBOSE=1 2>&1 | tee make.out 
 
