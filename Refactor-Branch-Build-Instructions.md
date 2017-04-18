@@ -10,18 +10,24 @@
 % cd build
 % ccmake ..
 ```
-
 Disable Exodus and Scotch. Set the prefix to wherever you want to install.
-
+```
 % make (this will also install)
+```
+After you build, you can set the CMAKE_PREFIX_PATH environment variable to have CMake automatically search this path for dependencies.
+```
+% export CMAKE_PREFIX_PATH=/prefix/path/used/above
+```
 
 ## Build FleCSI (refactor branch)
 
-% git clone --recursive git@github.com:laristra/flecsi.git  
-% cd flecsi  
-% git checkout refactor  
-% git submodule update --recursive  
-% mkdir build  
-% cd build  
+```
+% git clone --recursive git@github.com:laristra/flecsi.git
+% cd flecsi
+% git checkout refactor
+% git submodule update --recursive
+% mkdir build
+% cd build
 % ccmake ..
+```
 
