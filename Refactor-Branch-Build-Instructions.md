@@ -11,7 +11,22 @@ You will also need a version of MPI that supports MPI_THREAD_MULTIPLE. Newer ver
 % make
 % make install
 ```
-
+Executing the following commands will checkout the FleCSI Third-party libraries and build them with the correct configuration. You will need to supply a valid prefix path for the install.
+```
+% git clone --recursive git@github.com:laristra/flecsi-third-party.git
+% cd flecsi-third-party/legion
+% git checkout master
+% git pull
+% cd ..
+% mkdir build
+% cd build
+% cmake -DCMAKE_INSTALL_PREFIX=/home/user/packages/flecsi-tpl-openmpi
+% make (this will also install)
+```
+After you build, you can set the CMAKE_PREFIX_PATH environment variable to have CMake automatically search this path for dependencies.
+```
+% export CMAKE_PREFIX_PATH=/prefix/path/used/above
+```
 # On Darwin
 The same caveats apply to Legion and MPI as above. On Darwin, you can use the installed version of OpenMPI with the GNU 6.2 toolchain.
 ```
