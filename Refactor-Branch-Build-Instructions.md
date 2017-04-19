@@ -13,7 +13,7 @@ You will also need a version of MPI that supports MPI_THREAD_MULTIPLE. Newer ver
 ```
 
 # On Darwin
-These direction assume that you are using the FleCSI third party libraries project. The build is pretty vanilla except that you need to pull the latest Legion version.
+The same caveats apply to Legion and MPI as above. On Darwin, you can use the installed version of OpenMPI with the GNU 6.2 toolchain.
 ```
 % module load openmpi/2.0.1-gcc_6.2.0
 % module load cmake
