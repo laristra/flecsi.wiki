@@ -31,5 +31,9 @@ After you build, you can set the CMAKE_PREFIX_PATH environment variable to have 
 % mkdir build
 % cd build
 % ccmake ..
+Set these
+FLECSI_RUNTIME_MODEL="legion"
+ENABLE_MPI=ON
+Legion_ROOT
 ```
 
