@@ -27,29 +27,6 @@ After you build, you can set the CMAKE_PREFIX_PATH environment variable to have 
 ```
 % export CMAKE_PREFIX_PATH=/prefix/path/used/above
 ```
-# On Darwin
-The same caveats apply to Legion and MPI as above. On Darwin, you can use the installed version of OpenMPI with the GNU 6.2 toolchain.
-```
-% module load openmpi/2.0.1-gcc_6.2.0
-% module load cmake
-% git clone --recursive git@github.com:laristra/flecsi-third-party.git
-% cd flecsi-third-party/legion
-% git checkout master
-% git pull
-% cd ..
-% mkdir build
-% cd build
-% ccmake ..
-```
-You should disable Exodus and Scotch (default). Set the prefix to wherever you want to install.
-```
-% make (this will also install)
-```
-After you build, you can set the CMAKE_PREFIX_PATH environment variable to have CMake automatically search this path for dependencies.
-```
-% export CMAKE_PREFIX_PATH=/prefix/path/used/above
-```
-
 ## Build FleCSI (refactor branch)
 
 ```
@@ -66,3 +43,10 @@ ENABLE_MPI=ON
 Legion_ROOT
 make
 ```
+# On Darwin
+The same caveats apply to Legion and MPI as above. On Darwin, you can use the installed version of OpenMPI with the GNU 6.2 toolchain.
+```
+% module load openmpi/2.0.1-gcc_6.2.0
+% module load cmake
+```
+Otherwise the directions are the same as for a generic linux build.
