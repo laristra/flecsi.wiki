@@ -35,5 +35,6 @@ Set these
 FLECSI_RUNTIME_MODEL="legion"
 ENABLE_MPI=ON
 Legion_ROOT
+make
 ```
 
