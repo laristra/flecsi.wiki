@@ -54,3 +54,13 @@ cd build
 make
 
 ```
+
+There is kokkos_test unit test (https://github.com/laristra/flecsi/blob/master/flecsi/execution/test/kokkos.cc)  that can be used as an example of how to use kokkos in FleCSI
+
+you can execute it like:
+
+```
+cd build
+cd test/execution
+./kokkos_test -ll:gpu 1
+```
