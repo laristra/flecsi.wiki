@@ -43,5 +43,14 @@ make install
 # Building FleCSI
 
 ```
+git clone --recursive https://github.com/laristra/flecsi.git
+
+mkdir build
+
+cd build
+
+../arch/developer-clang legion kokkos
+
+make
 
 ```
