@@ -29,6 +29,8 @@ cd flecsi-third-party
 
 git checkout -b irina/kokkos origin/irina/kokkos
 
+git submodule update --recursive 
+
 mkdir build
 
 cd build
